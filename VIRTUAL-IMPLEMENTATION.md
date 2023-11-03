@@ -1,0 +1,14 @@
+# MODELLING OF EACH SUB-SYSTEM:
+
+
+## 1.ROTATING UNIT
+
+
+
+## 2.SCANNING UNIT
+
+
+
+## 3.NOTIFICATION AND DISPLAY UNIT:
+
+![Screenshot (7)](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/44f156de-347a-4996-8d0c-d85070c83624)
