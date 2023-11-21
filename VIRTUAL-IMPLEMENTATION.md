@@ -42,25 +42,27 @@
 
 # 3D STRUCTURES:
 
-1.Acrylic Plate 1:
+## 1.Acrylic Plate 1:
 ![Screenshot (40)](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/ee3b01e5-e47a-435a-9dcb-356c2e559a97)
 
-2.Acrylic Plate 2:
+## 2.Acrylic Plate 2:
+![WhatsApp Image 2023-11-21 at 21 27 42_54a2386d](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/6b302bd4-fcb5-4eb5-8bff-211ff688348e)
 
 
-3.Movable Plate:
+
+## 3.Movable Plate:
 ![Screenshot (41)](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/ce74c383-311c-47da-84c8-d6d4139ea3b4)
 
-4.Shaft 1:
+## 4.Shaft 1:
 ![Screenshot (45)](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/a4c3b572-0041-48f6-8456-3f5f0fcdecb0)
 
-5.Shaft 2:
+## 5.Shaft 2:
+![WhatsApp Image 2023-11-21 at 21 27 43_ddb7798b](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/2009637d-eee9-4f25-a424-9821dd8c17e5)
 
-
-6.Screw and Nut:
+## 6.Screw and Nut:
 ![Screenshot (47)](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/21f4f37a-80b3-42e4-910d-2f8371e4b718)
 
-7.Nuts:
+## 7.Nuts:
 ![Screenshot (46)](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/196a6a81-54a6-4f62-9432-1b5389a35a8b)
 
 
