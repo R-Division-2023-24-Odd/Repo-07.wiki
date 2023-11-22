@@ -65,6 +65,26 @@
 ## 7.Nuts:
 ![Screenshot (46)](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/196a6a81-54a6-4f62-9432-1b5389a35a8b)
 
+# GENEVA MECHANISM:
+
+## 1.Top plate:
+![image](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/3a92106b-6b36-42d6-9584-a0757edd8c2a)
+
+## 2.Shaft:
+![image](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/46fff5c1-61e6-417f-86b6-58132a27735a)
+
+## 3.Geneva wheel:
+![image](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/a6d2b64a-29c1-4011-bf44-e9866f22963e)
+
+## 4.Driving Wheel:
+![image](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/fbb88f82-1765-4964-a998-9a5138fd2c71)
+
+## 5.Connector:
+![image](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/a524a345-a448-4a51-beb1-88ed3b823fb7)
+
+## 6. Bolt:
+![image](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/696490ee-72fe-4976-b32d-830623d8805e)
+
 
 
 
