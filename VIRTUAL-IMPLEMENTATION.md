@@ -59,7 +59,7 @@
 ## 5.Shaft 2:
 ![WhatsApp Image 2023-11-21 at 21 27 43_ddb7798b](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/2009637d-eee9-4f25-a424-9821dd8c17e5)
 
-## 6.Screw and Nut:
+## 6.Screw :
 ![Screenshot (47)](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/21f4f37a-80b3-42e4-910d-2f8371e4b718)
 
 ## 7.Nuts:
@@ -86,5 +86,18 @@
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/696490ee-72fe-4976-b32d-830623d8805e)
 
 
+# ASEMBLED MODELS:
+
+## 1.LEAD-SCREW MECHANISM:
+
+![WhatsApp Image 2023-11-23 at 08 45 55_c45990a6](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/3ff4e221-16ff-4cdb-9035-9cb288229fff)
+
+## 2.GENEVA MECHANISM:
+
+ 
+![WhatsApp Image 2023-11-23 at 08 44 38_5437a5aa](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/2233cf3a-3089-4370-b0d2-9383d82f98b9)
 
 
+# FINAL ASSEMBLED MODEL:
+
+![WhatsApp Image 2023-11-23 at 12 56 39_7203dd3e](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147718486/efbd62f6-1207-4ce0-a789-7a24ec7921cd)
