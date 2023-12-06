@@ -11,7 +11,7 @@
 
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147573860/97609356-f28e-4c2f-aba2-9d74e57ef5d0)
 
-# SELECTED DESIGN:
+## SELECTED DESIGN:
 ![image](https://github.com/R-Division-2023-24-Odd/Repo-07/assets/147573860/3729a523-0b07-4ca3-96a9-81f9ff8dd91e)
 
 ## Function Clustering:
